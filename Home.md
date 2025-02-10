@@ -2,7 +2,8 @@ Welcome to the rsmc wiki!
 
 ## Implementation notes
 
-### Terrain generation (https://github.com/CuddlyBunion341/rsmc/pull/53)
+### Terrain generation ([#53](https://github.com/CuddlyBunion341/rsmc/pull/53))
+
 
 1. Step (terrain shaping)
 - 3D fractal perlin noise with low frequency, squash factor to determine terrain density at xyz.
